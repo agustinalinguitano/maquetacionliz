@@ -757,3 +757,261 @@ footer {
     margin-top: 0%;
     margin-bottom: 0%;
 }
+
+/*
+=======================================
+            RESPONSIVE
+=======================================
+*/
+
+@media (min-width: 769px) and (max-width: 1024px) {
+:root{
+    --mrg-lft:60px;
+    --mrg-top:60px;
+    --fs-h1:48px;
+    --fs-h2:36px;
+    --fs-texto:20px;
+}    
+body{
+    margin:5px 40px;
+}
+.seccion2{
+    padding:60px 60px;
+}
+.seccion4{
+    padding: 60px 60px;
+}
+.portadaIzq{
+    padding-left: 60px;
+}
+.portada h1{
+    font-size: 52px;
+}
+.portadaIzq h1{
+    font-size: 40px;
+}
+.portada p{
+    font-size: 24px;
+    max-width: 100%;
+}
+.boton2{
+    padding: 12px 50px;
+    font-size: 28px;
+}
+.seccion1 h2{
+    font-size:36px;
+}
+.seccion2 h1{
+font-size: 36px;
+}
+.seccion2 h3{
+    font-size: 28px;
+}
+.seccion2 p{
+    font-size: 22px;
+}
+.seccion2 .boton1{
+    font-size: 22px;
+}
+.voluntarioimg{
+    margin-right: 0;
+}
+.imgCarrusel3{
+    padding: 0 20px;
+}
+.carrusel-btn{
+    font-size: 44px;
+    padding: 10px 15px;
+}
+.seccion2 .carrusel-btn{
+    font-size: 44px;
+    padding: 10px 15px;
+}
+.carrusel-btn:hover{
+    font-size: 48px;
+}
+.seccion2 .carrusel-btn:hover{
+    font-size: 48px;
+}
+.tarjetas3{
+    flex-wrap: wrap;
+}
+header nav li{
+    margin-left: 10px;
+}
+header nav ul{
+    gap: 12px; 
+}
+.seccion3 .contenedor1 {
+    flex-direction: column;
+}
+.seccion3 .contenedor1 img{
+    max-width: 60%;
+}
+.infoSeccion3{
+    text-align: center;
+}
+}
+
+@media (max-width: 768px) {
+    :root{
+        --mrg-lft:20px;
+        --mrg-top:40px;
+        --fs-h1:36px;
+        --fs-h2:28px;
+        --fs-h3:20px;
+        --fs-texto:18px;
+        --fs-h4:16px;
+        --esp-gap-Titulos:20px;
+    }
+body{
+    margin:5px 10px;
+}
+.seccion2 {
+    padding:40px 20px;
+}
+.seccion4 {
+    padding:40px 20px;
+}
+.seccion2 .carrusel-item .contenedor1 {
+    padding:0;
+    flex-direction: column;
+    gap: 20px;
+}
+.portada h1{
+    font-size: 40px;
+}
+.portadaIzq h1{
+    font-size: 32px;
+}
+.portada p{
+    font-size:20px;
+    max-width:100%;
+    margin-bottom: 30px;
+}
+.seccion1 h2{
+    font-size: 28px;
+}
+.seccion2 h1{
+    font-size: 28px;
+}
+.seccion2 h3{
+    font-size: 22px;
+}
+.seccion2 p{
+    font-size: 18px;
+}
+.seccion2 .boton1{
+    font-size: 20px;
+}
+.contenedor1{
+    flex-direction: column;
+}
+.portada{
+    flex-direction: column;
+}
+.voluntario1{
+    flex-direction: column;
+    gap:20px
+}
+.infoFooter{
+flex-direction: column;
+align-items: center;
+gap: 20px;
+}
+.infoIntegrantes{
+    flex-direction: column;
+}
+.portadaIzq{
+    padding: 0 20px;
+}
+ .portadaDer{
+    justify-content:center;
+ }
+ .portadaDer img{
+    max-height: 400px;
+ }
+ .voluntarioimg{
+    width: 80%;
+    margin: 0 auto;
+ }
+ .botonvoluntario{
+    margin-top: 40px;
+ }
+ .donaciontxt{
+    max-width: 100%;
+ }
+ .seccion1 .donartitulo{
+    max-width: 100%;
+ }
+ .imgCarrusel3{
+    padding: 0 20px;
+ }
+ .tarjetas3{
+    flex-direction: column;
+    align-items: center;
+    margin-top: var(--mrg-top);
+    margin-bottom: var(--mrg-top);
+ }
+ .tarjeta{
+    width:100%;
+    max-width: 320px;
+ }
+ .carrusel-btn{
+    font-size: 28px;
+    padding: 5px 8px;
+    top: auto;
+    bottom: 10px;
+    transform: none;
+ }
+ .seccion2 .carrusel-btn{
+    font-size: 28px;
+    padding: 5px 8px;
+    top: auto;
+    bottom: 10px;
+    transform: none;
+ }
+ .carrusel-btn:hover{
+    font-size: 28px;
+ }
+ .seccion2 .carrusel-btn:hover{
+    font-size: 28px;
+ }
+ header{
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px 20px;
+    gap:10px;
+ }
+ header nav ul{
+    gap:10px;
+    flex-wrap: wrap;
+    justify-content: center;
+ }
+ header nav li{
+    margin-left: 0;
+ }
+ header img{
+    max-height: 50px;
+ }
+ .infoFooter{
+    flex-direction: column;
+ }
+ .headerdelFooter{
+    align-items: center;
+ }
+ .redes{
+    justify-content: center;
+ }
+ .contenedor-carrusel{
+    padding-bottom: 50px;
+ }
+ .boton2{
+    font-size: 24px;
+    padding: 12px 40px;
+ }
+
+}
+
+
